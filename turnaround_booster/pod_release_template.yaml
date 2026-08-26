@@ -11,7 +11,7 @@ spec:
   nodeName: gpu-node-01
   containers:
   - name: main
-    image: ketidevit2/prism-gpt2-exp:v5
+    image: ketidevit2/kraken-gpt2-exp:v5
     imagePullPolicy: IfNotPresent
     command: ["env", "LD_PRELOAD=", "python3", "/scripts/inference_script_v2.py"]
     resources:

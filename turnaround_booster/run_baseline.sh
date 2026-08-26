@@ -143,7 +143,7 @@ print(best if best else 'N/A')
 # Delete pods (no-op if missing)
 cleanup_pods() {
     local suffix="$1"
-    kubectl delete pod "prism-a-${suffix}" "prism-b-${suffix}" \
+    kubectl delete pod "kraken-a-${suffix}" "kraken-b-${suffix}" \
         -n "${NAMESPACE}" --ignore-not-found --wait=false 2>/dev/null || true
 }
 
@@ -156,8 +156,8 @@ apply_pod() {
 
 # ── Setup ────────────────────────────────────────────────────────────────────
 
-log "Creating inference script ConfigMap (prism-inference-script)..."
-kubectl create configmap prism-inference-script \
+log "Creating inference script ConfigMap (kraken-inference-script)..."
+kubectl create configmap kraken-inference-script \
     --from-file=inference_script.py="${SCRIPT_DIR}/inference_script.py" \
     -n "${NAMESPACE}" \
     --dry-run=client -o yaml \
@@ -176,8 +176,8 @@ FAIL=0
 
 for i in $(seq 1 "${N}"); do
     SUFFIX=$(printf "%03d" "${i}")
-    POD_A="prism-a-${SUFFIX}"
-    POD_B="prism-b-${SUFFIX}"
+    POD_A="kraken-a-${SUFFIX}"
+    POD_B="kraken-b-${SUFFIX}"
     IS_WARMUP=$(( i <= WARMUP ? 1 : 0 ))
 
     log "══════════════════════════════════════════"

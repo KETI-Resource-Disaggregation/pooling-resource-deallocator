@@ -4,14 +4,14 @@ metadata:
   name: __POD_NAME__
   namespace: default
   labels:
-    app: prism-exp
+    app: kraken-exp
     experiment: baseline
 spec:
   restartPolicy: Never
   nodeName: gpu-node-01
   containers:
   - name: inference
-    image: ketidevit2/prism-gpt2-exp:v5
+    image: ketidevit2/kraken-gpt2-exp:v5
     imagePullPolicy: IfNotPresent
     command: ["env", "LD_PRELOAD=", "python3", "/scripts/inference_script.py"]
     volumeMounts:
@@ -30,4 +30,4 @@ spec:
   volumes:
   - name: scripts
     configMap:
-      name: prism-inference-script
+      name: kraken-inference-script

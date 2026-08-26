@@ -13,7 +13,7 @@ spec:
   shareProcessNamespace: true
   containers:
   - name: main
-    image: ketidevit2/prism-gpt2-exp:v5
+    image: ketidevit2/kraken-gpt2-exp:v5
     imagePullPolicy: IfNotPresent
     command: ["env", "LD_PRELOAD=", "python3", "/scripts/inference_script_v3.py"]
     resources:
@@ -30,7 +30,7 @@ spec:
     - name: TRANSFORMERS_CACHE
       value: "/model-cache"
   - name: watcher
-    image: ketidevit2/prism-gpt2-exp:v5
+    image: ketidevit2/kraken-gpt2-exp:v5
     imagePullPolicy: IfNotPresent
     command: ["python3", "/scripts/exit_watcher.py"]
     volumeMounts:
