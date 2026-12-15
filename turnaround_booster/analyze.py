@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-analyze.py — 내부 시험 Baseline statistical analysis.
+analyze.py — 시험 Baseline statistical analysis.
 Usage: python3 analyze.py results/baseline_results.csv
 """
 import sys

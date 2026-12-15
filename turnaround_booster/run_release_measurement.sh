@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# run_release_measurement.sh — 내부 시험: GPU resource release pipeline measurement
+# run_release_measurement.sh — 시험: GPU resource release pipeline measurement
 # Measures T0 (inference done) → T6 (node API update) with all sub-stages.
 #
 # Usage: bash run_release_measurement.sh [N=20]

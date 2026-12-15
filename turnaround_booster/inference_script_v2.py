@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-내부 시험: GPU resource release pipeline measurement.
+시험: GPU resource release pipeline measurement.
 Outputs nanosecond timestamps T0 (inference done) and T1 (just before exit).
 """
 import sys

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-analyze_pipeline.py — 내부 시험 GPU resource release pipeline analysis.
+analyze_pipeline.py — 시험 GPU resource release pipeline analysis.
 Usage: python3 analyze_pipeline.py results/exp2/release_results.csv
 """
 import sys

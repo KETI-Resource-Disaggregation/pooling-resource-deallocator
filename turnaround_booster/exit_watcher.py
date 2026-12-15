@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-내부 시험: exit_watcher.py
+시험: exit_watcher.py
 Runs as a sidecar with shareProcessNamespace=true.
 Polls every 1ms for the inference process to exit, then prints [T1] ns timestamp.
 """

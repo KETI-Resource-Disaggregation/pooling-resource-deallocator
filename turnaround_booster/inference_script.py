@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-GPT-2 Medium inference script for 내부 시험 baseline lifecycle measurement.
+GPT-2 Medium inference script for 시험 baseline lifecycle measurement.
 Outputs ISO8601 timestamps at each lifecycle stage to stdout.
 """
 import sys

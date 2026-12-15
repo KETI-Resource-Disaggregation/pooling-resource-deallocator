@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# run_precision_measurement.sh — 내부 시험: edgecore precision stage decomposition
+# run_precision_measurement.sh — 시험: edgecore precision stage decomposition
 # Measures T0~T6 pipeline with nanosecond precision using edgecore --v=4 logs.
 #
 # Usage: bash run_precision_measurement.sh [N=20]

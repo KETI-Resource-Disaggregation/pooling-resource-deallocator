@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-내부 시험: inference_script_v3.py
+시험: inference_script_v3.py
 Prints [T0] (nanosecond) after inference, then immediately exits.
 T1 is detected by exit_watcher sidecar via pgrep.
 """

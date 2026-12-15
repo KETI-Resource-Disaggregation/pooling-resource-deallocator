@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# run_baseline.sh — 내부 시험 Baseline: GPU Pod lifecycle measurement
+# run_baseline.sh — 시험 Baseline: GPU Pod lifecycle measurement
 # Usage: bash run_baseline.sh [N=20]
 #
 # Measures each stage from Pod A inference end → Pod B first inference start.

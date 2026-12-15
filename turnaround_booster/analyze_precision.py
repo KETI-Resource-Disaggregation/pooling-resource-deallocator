@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-analyze_precision.py — 내부 시험 stage decomposition analysis.
+analyze_precision.py — 시험 stage decomposition analysis.
 Usage: python3 analyze_precision.py results/exp3/precision_results.csv
 """
 
@@ -55,7 +55,7 @@ def main():
     warmup = [r for r in rows if r.get("warmup", "1") == "1"]
 
     print(f"\n{'='*65}")
-    print(f"  내부 시험: GPU Resource Release Stage Decomposition")
+    print(f"  시험: GPU Resource Release Stage Decomposition")
     print(f"{'='*65}")
     print(f"  Total iterations: {total}  (warmup={len(warmup)}, real={len(real)})\n")
 
